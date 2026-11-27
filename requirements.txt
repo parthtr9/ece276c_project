@@ -1,0 +1,7 @@
+numpy
+scipy
+pybullet>=3.2.5
+torch>=2.0
+pandas
+matplotlib
+pillow

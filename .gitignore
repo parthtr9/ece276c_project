@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/*.npz
+models/ens_r0.pt
+models/tmp.pt
+.DS_Store
+results/*.npy
